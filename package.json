@@ -1,0 +1,17 @@
+{
+  "name": "mod4-entrega",
+  "version": "1.0.0",
+  "description": "Entrega Módulo 4 - Bootstrap + jQuery + SCSS + Gulp",
+  "scripts": {
+    "scss": "node-sass -o css/ scss/",
+    "watch:sass": "node-sass -w scss/ -o css/",
+    "build": "npm run scss && gulp build",
+    "dist": "gulp build"
+  },
+  "devDependencies": {
+    "node-sass": "^8.0.0",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "del": "^6.0.0"
+  }
+}
